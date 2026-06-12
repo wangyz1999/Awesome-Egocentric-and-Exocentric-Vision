@@ -267,6 +267,7 @@ This repo complements our survey and is continuously updated.
 | Dataset |   Year   |   Paper  |   Project| Code|
 |:--------|:--------:|:--------:|:--------:|:--------:|
 |GazeVQA|2023|[Gazevqa: A video question answering dataset for multiview eye-gaze task-oriented collaborations](https://aclanthology.org/2023.emnlp-main.648/)|-|[Github](https://github.com/mfurkanilaslan/GazeVQA)
+|GameplayQA<br>(synthetic, POV-synced ego+exo)|2026|[GameplayQA: A Benchmarking Framework for Decision-Dense POV-Synced Multi-Video Understanding of 3D Virtual Agents](https://arxiv.org/abs/2603.24329)|[Project](https://hats-ict.github.io/gameplayqa/)|[Github](https://github.com/HATS-ICT/GameplayQA)
 
 ### Egocentric Wearer Identification
 | Dataset |   Year   |   Paper  |   Project| Code|
